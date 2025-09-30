@@ -10,11 +10,11 @@
         
         <!-- Rows for card sections -->
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/> <!--Header-->
-            <RowDefinition Height="2*"/> <!--Image-->
-            <RowDefinition Height="Auto"/> <!--Sub Info-->
-            <RowDefinition Height="*"/> <!--Move 1-->
-            <RowDefinition Height="*"/> <!--Move 2-->
+            <RowDefinition Height="Auto"/> <!--HEADER-->
+            <RowDefinition Height="2*"/> <!--IMAGE-->
+            <RowDefinition Height="Auto"/> <!--SUB INFO-->
+            <RowDefinition Height="*"/> <!--MOVE 1-->
+            <RowDefinition Height="*"/> <!--MOVE 2-->
             <RowDefinition Height="Auto"/> <!--Fight info-->
             <RowDefinition Height="Auto"/> <!--Footer / Info-->
         </Grid.RowDefinitions>
@@ -25,45 +25,142 @@
             <ColumnDefinition Width="*"/>
             <ColumnDefinition Width="Auto"/>
         </Grid.ColumnDefinitions>
-        
-        <!-- Header -->
 
-        <Border Grid.Row="0" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-            <TextBlock Text="Header" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Grid Grid.Row="0" Grid.ColumnSpan="3" Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/> <!-- NAME -->
+                <ColumnDefinition Width="*"/> <!-- SPACE -->
+                <ColumnDefinition Width="Auto"/> <!-- HP -->
+            </Grid.ColumnDefinitions>
 
-        </Border>
-        
-        <!-- Picture area -->
-        <Border Grid.Row="1" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-            <Rectangle Width="200" Height="200" Fill="DarkGray" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <!-- NAME -->
+            <Border Grid.Column="0" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
+                <TextBlock Text="Name" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            
+            <!-- EMPTY SPACE -->
+            <Border Grid.Column="1" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
+                <TextBlock Text="(empty)" HorizontalAlignment="Center" VerticalAlignment="Center"
+                           />
+            </Border>
+            
+            <!-- HP -->
+            <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
+                <TextBlock Text="HP" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
 
-        </Border>
-        
-        <!-- Sub info -->
-        <Border Grid.Row="2" Grid.ColumnSpan="3" Margin="5"  BorderBrush="Black" BorderThickness="1">
-            <TextBlock Text="Sub Info" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Grid>
 
+        <!--IMAGE ROW 1-->
+        <Border Grid.Row="1" Grid.ColumnSpan="3" Margin="6" BorderBrush="Black" BorderThickness="1" Background="LightGray">
+            <Rectangle Width="220" Height="220" Fill="Gray" HorizontalAlignment="Center" VerticalAlignment="Center"/>
         </Border>
         
-        <!-- Move 1 -->
-        <Border Grid.Row="3" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-            <TextBlock Text="Move 1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <!--SUB INFO ROW 2-->
+        <Border Grid.Row="2" Grid.ColumnSpan="3" Margin="6" BorderBrush="Black" BorderThickness="1">
+            <TextBlock Text="Sub info / NO.0083 Wild Duck Pokemon HY: 2'7 WT 33.1 ibs." TextAlignment="Center"/>
+        </Border>
+        
+        <!--MOVE 1 ROW 3-->
+        <Grid Grid.Row="3" Grid.ColumnSpan="3" Margin="6">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/> <!--MOVE HEADER-->
+                <RowDefinition Height="Auto"/> <!--MOVE DESCRIPTION-->
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/> <!--ICON-->
+                <ColumnDefinition Width="*"/> <!--NAME-->
+                <ColumnDefinition Width="Auto"/> <!--DMG-->
+            </Grid.ColumnDefinitions>
 
-        </Border>
+            <!--HEADER ROW-->
+            <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Icon"/>
+            </Border>
+
+            <Border Grid.Row="0" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="MOVE NAME" TextAlignment="Center"/>
+            </Border>
+
+            <Border Grid.Row="0" Grid.Column="2" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="DMG"/>
+            </Border>
+            
+            <!--DESCRIPTION ROW-->
+            <Border Grid.Row="1" Grid.ColumnSpan="3" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Move description goes here..." TextWrapping="Wrap"/>
+            </Border>
+        </Grid>
         
-        <!-- Move 2 -->
-        <Border Grid.Row="4" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-            <TextBlock Text="Move 2" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        </Border>
+        <!--MOVE 2 ROW 4-->
+        <Grid Grid.Row="4" Grid.ColumnSpan="3" Margin="6">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            
+            <!--HEADER ROW-->
+            <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Icon"/>
+            </Border>
+
+            <Border Grid.Row="0" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="MOVE NAME" TextAlignment="Center"/>
+            </Border>
+
+            <Border Grid.Row="0" Grid.Column="2" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2" >
+                <TextBlock Text="DMG"/>
+            </Border>
+            
+            <!--DESCRIPTION ROW-->
+            <Border Grid.Row="1" Grid.ColumnSpan="3" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Move description goes here..." TextWrapping="Wrap"/>
+            </Border>
+        </Grid>
         
-        <!-- Fight Info -->
-        <Border Grid.Row="5" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black"  BorderThickness="1">
-            <TextBlock Text="Weakness etc" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        </Border>
+        <!--FIGHT INFO ROW 5-->
+        <Grid Grid.Row="5" Grid.ColumnSpan="3" Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            
+            <Border Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Weakness" />
+            </Border>
+            <Border  Grid.Column="1" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Resistance"/>
+            </Border>
+            <Border  Grid.Column="2" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Retreat"/>
+            </Border>
+        </Grid>
+
+        <!--FOOTER ROW 6-->
+        <Grid Grid.Row="6" Grid.ColumnSpan="3" Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="Illus. KG-2000"/>
+            </Border>
+            <Border Grid.Column="1"  BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="SET 083/165"/>
+            </Border>
+           
+            <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock  Text="Description..." TextWrapping="Wrap"/>
+            </Border>
+        </Grid>
         
-        <!-- Footer -->
-        <Border Grid.Row="6" Grid.Column="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-            <TextBlock Text="Info" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-        </Border>
     </Grid>
 </Window>
